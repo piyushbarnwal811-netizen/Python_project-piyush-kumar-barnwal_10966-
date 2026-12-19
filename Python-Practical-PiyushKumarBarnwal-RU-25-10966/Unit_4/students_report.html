@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student ETL Report</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 2rem; background: #f5f7fb; color: #1f2937; }
+    h1 { color: #1e3a8a; margin-bottom: 0.25rem; }
+    .meta { color: #4b5563; margin-bottom: 1.5rem; font-size: 0.95rem; }
+    .cards { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .card { background: #ffffff; border-radius: 10px; padding: 1rem 1.25rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); min-width: 150px; }
+    .card .label { font-size: 0.8rem; color: #6b7280; text-transform: uppercase; letter-spacing: 0.04em; }
+    .card .value { font-size: 1.5rem; font-weight: 700; color: #1e40af; margin-top: 0.25rem; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-bottom: 2rem; }
+    th, td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid #e5e7eb; }
+    th { background: #1e3a8a; color: #ffffff; font-weight: 600; }
+    tr:nth-child(even) td { background: #f9fafb; }
+    .badge { background: #dcfce7; color: #166534; padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Structured Data ETL Report</h1>
+  <p class="meta">Author: Piyush Kumar Barnwal (RU-25-10966) &bull; Filter Threshold: Score &ge; 75.0 &bull; Generated: 2026-12-19 10:27:30</p>
+
+  <div class="cards">
+    <div class="card"><div class="label">Total Records</div><div class="value">15</div></div>
+    <div class="card"><div class="label">Filtered (&ge; 75)</div><div class="value">10</div></div>
+    <div class="card"><div class="label">Overall Mean</div><div class="value">79.73</div></div>
+    <div class="card"><div class="label">Min / Max</div><div class="value">58.0 / 95.5</div></div>
+  </div>
+
+  <h2>Branch-Wise Summary Statistics</h2>
+  <table>
+    <thead><tr><th>Branch</th><th>Count</th><th>Mean Score</th><th>Min</th><th>Max</th></tr></thead>
+    <tbody>
+      <tr><td>CSE</td><td>5</td><td>88.00</td><td>79.50</td><td>95.50</td></tr>
+<tr><td>ECE</td><td>4</td><td>77.62</td><td>64.50</td><td>90.00</td></tr>
+<tr><td>IT</td><td>3</td><td>79.67</td><td>69.00</td><td>94.00</td></tr>
+<tr><td>ME</td><td>3</td><td>68.83</td><td>58.00</td><td>77.50</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Filtered Students (Score &ge; 75.0)</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>S114</td><td>Kavya Iyer</td><td>CSE</td><td><strong>95.50</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S104</td><td>Priya Nair</td><td>IT</td><td><strong>94.00</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S101</td><td>Piyush Kumar Barnwal</td><td>CSE</td><td><strong>91.50</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S111</td><td>Siddharth Rao</td><td>ECE</td><td><strong>90.00</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S102</td><td>Ananya Sharma</td><td>CSE</td><td><strong>88.00</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S110</td><td>Neha Kapoor</td><td>CSE</td><td><strong>85.50</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S107</td><td>Aditya Joshi</td><td>ECE</td><td><strong>82.00</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S106</td><td>Sneha Gupta</td><td>CSE</td><td><strong>79.50</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S113</td><td>Arjun Malhotra</td><td>ME</td><td><strong>77.50</strong></td><td><span class='badge'>Active</span></td></tr>
+<tr><td>S108</td><td>Meera Reddy</td><td>IT</td><td><strong>76.00</strong></td><td><span class='badge'>Active</span></td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

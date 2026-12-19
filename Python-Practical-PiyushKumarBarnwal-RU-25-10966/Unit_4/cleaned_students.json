@@ -1,0 +1,117 @@
+{
+    "metadata": {
+        "generated_at": "2026-12-19 10:27:30",
+        "filter_threshold": 75.0,
+        "filtered_count": 10
+    },
+    "summary_statistics": {
+        "total_records": 15,
+        "overall_mean": 79.73,
+        "overall_min": 58.0,
+        "overall_max": 95.5,
+        "count_per_branch": {
+            "CSE": 5,
+            "ECE": 4,
+            "IT": 3,
+            "ME": 3
+        },
+        "branch_statistics": {
+            "CSE": {
+                "count": 5,
+                "mean": 88.0,
+                "min": 79.5,
+                "max": 95.5
+            },
+            "ECE": {
+                "count": 4,
+                "mean": 77.62,
+                "min": 64.5,
+                "max": 90.0
+            },
+            "IT": {
+                "count": 3,
+                "mean": 79.67,
+                "min": 69.0,
+                "max": 94.0
+            },
+            "ME": {
+                "count": 3,
+                "mean": 68.83,
+                "min": 58.0,
+                "max": 77.5
+            }
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": "S114",
+            "Name": "Kavya Iyer",
+            "Branch": "CSE",
+            "Score": 95.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S104",
+            "Name": "Priya Nair",
+            "Branch": "IT",
+            "Score": 94.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S101",
+            "Name": "Piyush Kumar Barnwal",
+            "Branch": "CSE",
+            "Score": 91.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S111",
+            "Name": "Siddharth Rao",
+            "Branch": "ECE",
+            "Score": 90.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S102",
+            "Name": "Ananya Sharma",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S110",
+            "Name": "Neha Kapoor",
+            "Branch": "CSE",
+            "Score": 85.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S107",
+            "Name": "Aditya Joshi",
+            "Branch": "ECE",
+            "Score": 82.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S106",
+            "Name": "Sneha Gupta",
+            "Branch": "CSE",
+            "Score": 79.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S113",
+            "Name": "Arjun Malhotra",
+            "Branch": "ME",
+            "Score": 77.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S108",
+            "Name": "Meera Reddy",
+            "Branch": "IT",
+            "Score": 76.0,
+            "Status": "Active"
+        }
+    ]
+}
